@@ -1,0 +1,21 @@
+# API
+
+- `GET /api/health`
+- `GET /api/dashboard`
+- `GET /api/sources`
+- `POST /api/sources`
+- `GET /api/documents`
+- `POST /api/documents/upload?source_id=...`
+- `GET /api/documents/{document_id}/passages`
+- `DELETE /api/documents/{document_id}`
+- `POST /api/demo/ingest`
+- `GET /api/evidence/search?q=...`
+- `POST /api/research`
+- `GET /api/research/{request_id}`
+- `GET /api/audit/{request_id}`
+- `GET /api/reports`
+- `PUT /api/reports/{report_id}`
+- `POST /api/reports/{report_id}/review`
+- `GET /api/reports/{report_id}/pdf`
+- `GET /api/evaluation/results`
+- `GET /api/evaluation/export`

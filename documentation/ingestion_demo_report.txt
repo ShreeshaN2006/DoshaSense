@@ -1,0 +1,72 @@
+DoshaSense - ingestion demonstration output
+============================================================================================================
+Generated : 2026-11-18 09:09
+Pack      : C:\Users\Admin\Desktop\DoshaSense\sample_documents\demo_pack
+Result    : 5 indexed, 0 already indexed, 30 new passages
+
+FILE                                    FMT    STATUS             PASSAGES  PAGES  SECTIONS              HASH
+-------------------------------------------------------------------------------------------------------------
+01_prakriti_assessment_report.md        .md    indexed                   7      0         7  50356b263f04b666
+02_lipid_panel_lab_report.html          .html  indexed                   7      0         5  6db97f6380cace08
+03_physician_consultation_note.txt      .txt   indexed                   2      0         0  2c341cda976367de
+04_prescription_reconciliation.docx     .docx  indexed                  11      0         5  cba0bc492f7bd85f
+05_reference_range_excerpt.pdf          .pdf   indexed                   3      3         0  cb10c5aaf6f0c768
+
+DETECTED SECTIONS
+------------------------------------------------------------------------------------------------------------
+01_prakriti_assessment_report.md
+   - Prakriti Assessment Report
+   - 1. Subject and method
+   - 2. Constitution recorded
+   - 3. Pulse and digestion
+   - 4. Sleep and energy
+   - 5. Consistency check
+   - 6. Gaps in this record
+02_lipid_panel_lab_report.html
+   - Synthetic Lipid Panel Laboratory Report
+   - 1. Sample and method
+   - 2. Recorded values
+   - 3. Interpretation recorded in the report
+   - 4. Known gaps in this report
+03_physician_consultation_note.txt
+   - no section metadata (plain text is chunked without headings)
+04_prescription_reconciliation.docx
+   - Synthetic Prescription Reconciliation Sheet
+   - 1. Prescriber and dispensing details
+   - 2. Recorded prescription
+   - 3. Reconciliation findings
+   - 4. Missing information
+05_reference_range_excerpt.pdf
+   - no section metadata (plain text is chunked without headings)
+
+FIRST EXTRACTED PASSAGE
+------------------------------------------------------------------------------------------------------------
+01_prakriti_assessment_report.md  (.md)
+   SYNTHETIC DEMONSTRATION DOCUMENT — prepared for the DoshaSense prototype. This is not a real patient
+   record, a clinical assessment, or a diagnosis. Every observation below is fabricated for software
+   testing.
+
+02_lipid_panel_lab_report.html  (.html)
+   SYNTHETIC DEMONSTRATION DOCUMENT — not a real laboratory report, result sheet, or clinical record.
+   Prepared only to exercise HTML extraction in the DoshaSense prototype.
+
+03_physician_consultation_note.txt  (.txt)
+   SYNTHETIC PHYSICIAN CONSULTATION NOTE — NOT A REAL CLINICAL RECORD This note is fabricated for the
+   DoshaSense demonstration. It does not describe a real patient, a real consultation, or a real
+   clinical decision, and it m…
+
+04_prescription_reconciliation.docx  (.docx)
+   SYNTHETIC DEMONSTRATION DOCUMENT — prepared for the DoshaSense prototype. This is not a real
+   prescription, laboratory report, clinical record or guideline, and it must not be cited as clinical
+   evidence of any kind.
+
+05_reference_range_excerpt.pdf  (.pdf)
+   Synthetic Clinical Reference Range Excerpt SYNTHETIC DEMONSTRATION DOCUMENT — prepared for the
+   DoshaSense prototype. This is not a real prescription, laboratory report, clinical record or
+   guideline, and it must not be ci…
+
+NOTE
+------------------------------------------------------------------------------------------------------------
+Every file in this pack is synthetic Ayurvedic demonstration material. None of it is a
+real patient record, laboratory report, prescription or clinical guideline, and none of it
+supports a diagnosis, a prescription or a treatment decision.

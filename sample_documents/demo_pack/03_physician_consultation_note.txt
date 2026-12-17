@@ -1,0 +1,7 @@
+SYNTHETIC PHYSICIAN CONSULTATION NOTE — NOT A REAL CLINICAL RECORD
+
+This note is fabricated for the DoshaSense demonstration. It does not describe a real patient, a real consultation, or a real clinical decision, and it must not be relied on as medical evidence.
+
+The subject is recorded as attending a follow-up consultation for fatigue and irregular digestion. The note states that the Prakriti assessment recorded a Vata-Pitta constitution, that the pulse was thin and irregular, and that the digestion history described bloating after meals. The physician recorded no examination findings beyond the pulse, did not note the subject's weight, and did not record whether any laboratory report was reviewed during the visit.
+
+The plan section is deliberately incomplete. It records that a lipid panel had been advised at an earlier visit and that the subject was to continue an Ashwagandha churna preparation, without stating the dose, the frequency or the duration. No follow-up date is recorded, and the note does not say who would review the lipid values once they arrived. Because the plan omits the dose and the review step, this note cannot by itself reconcile the prescription against the laboratory report, and any check must display that gap instead of inferring an instruction.

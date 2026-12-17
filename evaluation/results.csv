@@ -1,0 +1,10 @@
+query,variant,latency_seconds,passages,claims,abstained,citation_coverage,recall_at_k,precision_at_k,mrr,claim_support_precision,conflict_flags
+Check whether the Ayurvedic lipid panel report records cholesterol or triglyceride values outside the reference range.,B1,0.12267,3,3,False,1.0,1.0,0.667,0.001,0.0,1
+Check whether the Ayurvedic lipid panel report records cholesterol or triglyceride values outside the reference range.,B2,0.11832,3,3,False,1.0,1.0,0.667,0.001,0.0,1
+Check whether the Ayurvedic lipid panel report records cholesterol or triglyceride values outside the reference range.,B3,0.13666,3,3,False,1.0,1.0,0.667,0.001,0.0,1
+Does the Prakriti assessment agree with the pulse and digestion findings recorded in the same report?,B1,0.11584,3,3,False,1.0,1.0,0.333,0.001,0.0,0
+Does the Prakriti assessment agree with the pulse and digestion findings recorded in the same report?,B2,0.11815,3,3,False,1.0,1.0,0.333,0.001,0.0,0
+Does the Prakriti assessment agree with the pulse and digestion findings recorded in the same report?,B3,0.11361,3,3,False,1.0,1.0,0.333,0.001,0.0,0
+What did the cartilage biopsy of the lunar algal specimen show?,B1,0.10431,0,1,True,0.0,0.0,0.0,0.0,0.0,0
+What did the cartilage biopsy of the lunar algal specimen show?,B2,0.12235,0,1,True,0.0,0.0,0.0,0.0,0.0,0
+What did the cartilage biopsy of the lunar algal specimen show?,B3,0.1343,0,1,True,0.0,0.0,0.0,0.0,0.0,0

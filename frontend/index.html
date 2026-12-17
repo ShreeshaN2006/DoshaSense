@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DoshaSense — Ayurvedic Report Check Workspace</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <div class="ambient" aria-hidden="true">
+    <span class="orb orb-a"></span>
+    <span class="orb orb-b"></span>
+    <span class="grain"></span>
+  </div>
+
+  <div class="shell">
+    <aside class="sidebar">
+      <a class="brand" href="#" data-page="dashboard">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" fill="none"><circle cx="20" cy="20" r="17" stroke="currentColor" stroke-width="1.1" opacity=".45"/><path d="M20 5c5.6 6.5 5.6 23.5 0 30C14.4 28.5 14.4 11.5 20 5Z" stroke="currentColor" stroke-width="1.2"/><path d="M6 20c6.5-5.6 21.5-5.6 28 0-6.5 5.6-21.5 5.6-28 0Z" stroke="currentColor" stroke-width="1.2" opacity=".8"/><circle cx="20" cy="20" r="3.1" fill="currentColor"/></svg>
+        </span>
+        <span class="brand-text">
+          <strong>DoshaSense</strong>
+          <em>Report check workspace</em>
+        </span>
+      </a>
+
+      <p class="nav-label">Workspace</p>
+      <nav class="nav" aria-label="Primary">
+        <button class="nav-item active" data-page="dashboard"><span class="ico" data-ico="grid"></span><span>Overview</span></button>
+        <button class="nav-item" data-page="research"><span class="ico" data-ico="search"></span><span>Report check</span></button>
+        <button class="nav-item" data-page="evidence"><span class="ico" data-ico="layers"></span><span>Evidence explorer</span></button>
+        <button class="nav-item" data-page="verification"><span class="ico" data-ico="check"></span><span>Verification</span></button>
+        <button class="nav-item" data-page="evaluation"><span class="ico" data-ico="chart"></span><span>Evaluation</span></button>
+        <p class="nav-label nav-label-inline">Governance</p>
+        <button class="nav-item" data-page="sources"><span class="ico" data-ico="book"></span><span>Source registry</span></button>
+        <button class="nav-item" data-page="documents"><span class="ico" data-ico="upload"></span><span>Ingestion</span></button>
+        <button class="nav-item" data-page="review"><span class="ico" data-ico="gate"></span><span>Human review</span></button>
+        <button class="nav-item" data-page="audit"><span class="ico" data-ico="pulse"></span><span>Audit trail</span></button>
+      </nav>
+
+      <div class="sidebar-foot">
+        <div class="status-line"><span class="pulse"></span> Local demo mode</div>
+        <p>No API key required. Synthetic corpus only.</p>
+      </div>
+    </aside>
+
+    <div class="content">
+      <header class="topbar">
+        <div class="crumb"><span>DoshaSense</span><span class="sep">/</span><span id="crumb">Overview</span></div>
+        <div class="topbar-right">
+          <span class="chip chip-soft"><span class="dot"></span> Local-first</span>
+          <span class="chip">Human-in-the-loop</span>
+          <span class="topbar-year">CAT-III · 2026</span>
+        </div>
+      </header>
+      <main class="main" id="app" aria-live="polite"></main>
+      <footer class="foot">
+        <span>DoshaSense — Ayurvedic report checker. Not a diagnosis, prescription or treatment decision.</span>
+        <span class="foot-meta">Dayananda Sagar University · CSE (AI&amp;ML)</span>
+      </footer>
+    </div>
+  </div>
+
+  <div class="toasts" id="toasts" aria-live="assertive"></div>
+  <script src="/static/app.js"></script>
+</body>
+</html>

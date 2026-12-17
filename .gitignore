@@ -1,0 +1,75 @@
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+.pytest_cache/
+.coverage
+.tox/
+.mypy_cache/
+.hypothesis/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Database
+data/doshasense.sqlite3
+data/*.sqlite3
+data/*.db
+
+# Document storage (local files)
+data/documents/*
+!data/documents/.gitkeep
+
+# Report storage (local files)
+data/reports/*
+!data/reports/.gitkeep
+
+# Logs
+*.log
+logs/
+.server.log
+
+# Build outputs
+dist/
+build/
+*.egg-info/
+*.whl
+
+# Presentation assets (generated)
+presentation/assets/*.png
+
+# Documentation generated files
+documentation/*.docx
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.bak
+
+# Model files (if any)
+*.bin
+*.pt
+*.onnx
+*.gguf
