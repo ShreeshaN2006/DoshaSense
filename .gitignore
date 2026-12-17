@@ -32,6 +32,9 @@ __pycache__/
 .DS_Store
 Thumbs.db
 
+# OpenCode
+.opencode/
+
 # Database
 data/doshasense.sqlite3
 data/*.sqlite3
